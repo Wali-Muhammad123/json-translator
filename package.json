@@ -1,0 +1,28 @@
+{
+  "name": "json-translator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "json-translator": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "json",
+    "translate",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.0",
+    "google-translate-api-browser": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1"
+  }
+}
